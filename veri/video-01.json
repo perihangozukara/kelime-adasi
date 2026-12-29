@@ -268,6 +268,2428 @@
     2,
     1
    ]
+  },
+  {
+   "kelime": "run",
+   "haller": [
+    [
+     "run",
+     "koşmak"
+    ],
+    [
+     "ran",
+     "koştu"
+    ],
+    [
+     "will run",
+     "koşacak"
+    ]
+   ],
+   "cumle": "The children ran around the garden all day.",
+   "cumleTr": "Çocuklar bütün gün bahçenin etrafında koştu.",
+   "obekler": [
+    [
+     "The children",
+     "çocuklar"
+    ],
+    [
+     "ran",
+     "koştu"
+    ],
+    [
+     "around the garden",
+     "bahçenin etrafında"
+    ],
+    [
+     "all day",
+     "bütün gün"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "swim",
+   "haller": [
+    [
+     "swim",
+     "yüzmek"
+    ],
+    [
+     "swam",
+     "yüzdü"
+    ],
+    [
+     "will swim",
+     "yüzecek"
+    ]
+   ],
+   "cumle": "My brother swam across the lake last week.",
+   "cumleTr": "Erkek kardeşim geçen hafta gölün karşısına yüzdü.",
+   "obekler": [
+    [
+     "My brother",
+     "erkek kardeşim"
+    ],
+    [
+     "swam",
+     "yüzdü"
+    ],
+    [
+     "across the lake",
+     "gölün karşısına"
+    ],
+    [
+     "last week",
+     "geçen hafta"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "give",
+   "haller": [
+    [
+     "give",
+     "vermek"
+    ],
+    [
+     "gave",
+     "verdi"
+    ],
+    [
+     "will give",
+     "verecek"
+    ]
+   ],
+   "cumle": "I gave my sister a silver ring on her birthday.",
+   "cumleTr": "Doğum gününde kız kardeşime gümüş bir yüzük verdim.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "gave",
+     "verdim"
+    ],
+    [
+     "my sister",
+     "kız kardeşime"
+    ],
+    [
+     "a silver ring",
+     "gümüş bir yüzük"
+    ],
+    [
+     "on her birthday",
+     "doğum gününde"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "kime",
+    "ne",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "sing",
+   "haller": [
+    [
+     "sing",
+     "şarkı söylemek"
+    ],
+    [
+     "sang",
+     "şarkı söyledi"
+    ],
+    [
+     "will sing",
+     "şarkı söyleyecek"
+    ]
+   ],
+   "cumle": "They sang a love song on the balcony until midnight.",
+   "cumleTr": "Gece yarısına kadar balkonda bir aşk şarkısı söylediler.",
+   "obekler": [
+    [
+     "They",
+     "onlar"
+    ],
+    [
+     "sang",
+     "söylediler"
+    ],
+    [
+     "a love song",
+     "bir aşk şarkısı"
+    ],
+    [
+     "on the balcony",
+     "balkonda"
+    ],
+    [
+     "until midnight",
+     "gece yarısına kadar"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "begin",
+   "haller": [
+    [
+     "begin",
+     "başlamak"
+    ],
+    [
+     "began",
+     "başladı"
+    ],
+    [
+     "will begin",
+     "başlayacak"
+    ]
+   ],
+   "cumle": "The concert began in the rain two days ago.",
+   "cumleTr": "Konser iki gün önce yağmurda başladı.",
+   "obekler": [
+    [
+     "The concert",
+     "konser"
+    ],
+    [
+     "began",
+     "başladı"
+    ],
+    [
+     "in the rain",
+     "yağmurda"
+    ],
+    [
+     "two days ago",
+     "iki gün önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "go",
+   "haller": [
+    [
+     "go",
+     "gitmek"
+    ],
+    [
+     "went",
+     "gitti"
+    ],
+    [
+     "will go",
+     "gidecek"
+    ]
+   ],
+   "cumle": "We went to the mountains by car on Saturday.",
+   "cumleTr": "Cumartesi günü arabayla dağlara gittik.",
+   "obekler": [
+    [
+     "We",
+     "biz"
+    ],
+    [
+     "went",
+     "gittik"
+    ],
+    [
+     "to the mountains",
+     "dağlara"
+    ],
+    [
+     "by car",
+     "arabayla"
+    ],
+    [
+     "on Saturday",
+     "cumartesi günü"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "buy",
+   "haller": [
+    [
+     "buy",
+     "satın almak"
+    ],
+    [
+     "bought",
+     "satın aldı"
+    ],
+    [
+     "will buy",
+     "satın alacak"
+    ]
+   ],
+   "cumle": "My mother bought fresh tomatoes at the market before noon.",
+   "cumleTr": "Annem öğleden önce pazarda taze domates satın aldı.",
+   "obekler": [
+    [
+     "My mother",
+     "annem"
+    ],
+    [
+     "bought",
+     "satın aldı"
+    ],
+    [
+     "fresh tomatoes",
+     "taze domates"
+    ],
+    [
+     "at the market",
+     "pazarda"
+    ],
+    [
+     "before noon",
+     "öğleden önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "bring",
+   "haller": [
+    [
+     "bring",
+     "getirmek"
+    ],
+    [
+     "brought",
+     "getirdi"
+    ],
+    [
+     "will bring",
+     "getirecek"
+    ]
+   ],
+   "cumle": "The postman brought a thick letter to my door last month.",
+   "cumleTr": "Postacı geçen ay kapıma kalın bir mektup getirdi.",
+   "obekler": [
+    [
+     "The postman",
+     "postacı"
+    ],
+    [
+     "brought",
+     "getirdi"
+    ],
+    [
+     "a thick letter",
+     "kalın bir mektup"
+    ],
+    [
+     "to my door",
+     "kapıma"
+    ],
+    [
+     "last month",
+     "geçen ay"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "think",
+   "haller": [
+    [
+     "think",
+     "düşünmek"
+    ],
+    [
+     "thought",
+     "düşündü"
+    ],
+    [
+     "will think",
+     "düşünecek"
+    ]
+   ],
+   "cumle": "I thought about your question carefully for two hours.",
+   "cumleTr": "İki saat boyunca sorunu dikkatlice düşündüm.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "thought",
+     "düşündüm"
+    ],
+    [
+     "about your question",
+     "sorunu"
+    ],
+    [
+     "carefully",
+     "dikkatlice"
+    ],
+    [
+     "for two hours",
+     "iki saat boyunca"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "catch",
+   "haller": [
+    [
+     "catch",
+     "yakalamak"
+    ],
+    [
+     "caught",
+     "yakaladı"
+    ],
+    [
+     "will catch",
+     "yakalayacak"
+    ]
+   ],
+   "cumle": "My uncle caught a big fish in the river at sunrise.",
+   "cumleTr": "Amcam gün doğarken nehirde büyük bir balık yakaladı.",
+   "obekler": [
+    [
+     "My uncle",
+     "amcam"
+    ],
+    [
+     "caught",
+     "yakaladı"
+    ],
+    [
+     "a big fish",
+     "büyük bir balık"
+    ],
+    [
+     "in the river",
+     "nehirde"
+    ],
+    [
+     "at sunrise",
+     "gün doğarken"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "fight",
+   "haller": [
+    [
+     "fight",
+     "kavga etmek"
+    ],
+    [
+     "fought",
+     "kavga etti"
+    ],
+    [
+     "will fight",
+     "kavga edecek"
+    ]
+   ],
+   "cumle": "Two birds fought over a piece of bread on the roof yesterday evening.",
+   "cumleTr": "İki kuş dün akşam çatıda bir parça ekmek için kavga etti.",
+   "obekler": [
+    [
+     "Two birds",
+     "iki kuş"
+    ],
+    [
+     "fought",
+     "kavga etti"
+    ],
+    [
+     "over a piece of bread",
+     "bir parça ekmek için"
+    ],
+    [
+     "on the roof",
+     "çatıda"
+    ],
+    [
+     "yesterday evening",
+     "dün akşam"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "icin",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "teach",
+   "haller": [
+    [
+     "teach",
+     "öğretmek"
+    ],
+    [
+     "taught",
+     "öğretti"
+    ],
+    [
+     "will teach",
+     "öğretecek"
+    ]
+   ],
+   "cumle": "She taught us a new game after school.",
+   "cumleTr": "O, okuldan sonra bize yeni bir oyun öğretti.",
+   "obekler": [
+    [
+     "She",
+     "o"
+    ],
+    [
+     "taught",
+     "öğretti"
+    ],
+    [
+     "us",
+     "bize"
+    ],
+    [
+     "a new game",
+     "yeni bir oyun"
+    ],
+    [
+     "after school",
+     "okuldan sonra"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "kime",
+    "ne",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "spend",
+   "haller": [
+    [
+     "spend",
+     "harcamak"
+    ],
+    [
+     "spent",
+     "harcadı"
+    ],
+    [
+     "will spend",
+     "harcayacak"
+    ]
+   ],
+   "cumle": "The tourists spent a lot of money in the old town in three days.",
+   "cumleTr": "Turistler üç günde eski şehirde çok para harcadı.",
+   "obekler": [
+    [
+     "The tourists",
+     "turistler"
+    ],
+    [
+     "spent",
+     "harcadı"
+    ],
+    [
+     "a lot of money",
+     "çok para"
+    ],
+    [
+     "in the old town",
+     "eski şehirde"
+    ],
+    [
+     "in three days",
+     "üç günde"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "send",
+   "haller": [
+    [
+     "send",
+     "göndermek"
+    ],
+    [
+     "sent",
+     "gönderdi"
+    ],
+    [
+     "will send",
+     "gönderecek"
+    ]
+   ],
+   "cumle": "He sent me a beautiful photo from Paris last summer.",
+   "cumleTr": "O, geçen yaz bana Paris'ten güzel bir fotoğraf gönderdi.",
+   "obekler": [
+    [
+     "He",
+     "o"
+    ],
+    [
+     "sent",
+     "gönderdi"
+    ],
+    [
+     "me",
+     "bana"
+    ],
+    [
+     "a beautiful photo",
+     "güzel bir fotoğraf"
+    ],
+    [
+     "from Paris",
+     "Paris'ten"
+    ],
+    [
+     "last summer",
+     "geçen yaz"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "kime",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    5,
+    2,
+    4,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "build",
+   "haller": [
+    [
+     "build",
+     "inşa etmek"
+    ],
+    [
+     "built",
+     "inşa etti"
+    ],
+    [
+     "will build",
+     "inşa edecek"
+    ]
+   ],
+   "cumle": "My father built a wooden bridge over the stream three years ago.",
+   "cumleTr": "Babam üç yıl önce derenin üstüne ahşap bir köprü inşa etti.",
+   "obekler": [
+    [
+     "My father",
+     "babam"
+    ],
+    [
+     "built",
+     "inşa etti"
+    ],
+    [
+     "a wooden bridge",
+     "ahşap bir köprü"
+    ],
+    [
+     "over the stream",
+     "derenin üstüne"
+    ],
+    [
+     "three years ago",
+     "üç yıl önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "wake",
+   "haller": [
+    [
+     "wake",
+     "uyanmak"
+    ],
+    [
+     "woke",
+     "uyandı"
+    ],
+    [
+     "will wake",
+     "uyanacak"
+    ]
+   ],
+   "cumle": "The baby woke up in the next room at three o'clock.",
+   "cumleTr": "Bebek saat üçte yan odada uyandı.",
+   "obekler": [
+    [
+     "The baby",
+     "bebek"
+    ],
+    [
+     "woke up",
+     "uyandı"
+    ],
+    [
+     "in the next room",
+     "yan odada"
+    ],
+    [
+     "at three o'clock",
+     "saat üçte"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "break",
+   "haller": [
+    [
+     "break",
+     "kırmak"
+    ],
+    [
+     "broke",
+     "kırdı"
+    ],
+    [
+     "will break",
+     "kıracak"
+    ]
+   ],
+   "cumle": "I broke my favourite cup in the kitchen on Monday.",
+   "cumleTr": "Pazartesi günü mutfakta en sevdiğim fincanı kırdım.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "broke",
+     "kırdım"
+    ],
+    [
+     "my favourite cup",
+     "en sevdiğim fincanı"
+    ],
+    [
+     "in the kitchen",
+     "mutfakta"
+    ],
+    [
+     "on Monday",
+     "pazartesi günü"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "choose",
+   "haller": [
+    [
+     "choose",
+     "seçmek"
+    ],
+    [
+     "chose",
+     "seçti"
+    ],
+    [
+     "will choose",
+     "seçecek"
+    ]
+   ],
+   "cumle": "You chose a nice gift for the teacher last Friday.",
+   "cumleTr": "Geçen cuma öğretmen için hoş bir hediye seçtin.",
+   "obekler": [
+    [
+     "You",
+     "sen"
+    ],
+    [
+     "chose",
+     "seçtin"
+    ],
+    [
+     "a nice gift",
+     "hoş bir hediye"
+    ],
+    [
+     "for the teacher",
+     "öğretmen için"
+    ],
+    [
+     "last Friday",
+     "geçen cuma"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "icin",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "drive",
+   "haller": [
+    [
+     "drive",
+     "sürmek"
+    ],
+    [
+     "drove",
+     "sürdü"
+    ],
+    [
+     "will drive",
+     "sürecek"
+    ]
+   ],
+   "cumle": "My cousin drove an old truck through the desert for a week.",
+   "cumleTr": "Kuzenim bir hafta boyunca çölde eski bir kamyon sürdü.",
+   "obekler": [
+    [
+     "My cousin",
+     "kuzenim"
+    ],
+    [
+     "drove",
+     "sürdü"
+    ],
+    [
+     "an old truck",
+     "eski bir kamyon"
+    ],
+    [
+     "through the desert",
+     "çölde"
+    ],
+    [
+     "for a week",
+     "bir hafta boyunca"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "ride",
+   "haller": [
+    [
+     "ride",
+     "binmek"
+    ],
+    [
+     "rode",
+     "bindi"
+    ],
+    [
+     "will ride",
+     "binecek"
+    ]
+   ],
+   "cumle": "We rode our bikes along the coast last year.",
+   "cumleTr": "Geçen yıl sahil boyunca bisikletlerimize bindik.",
+   "obekler": [
+    [
+     "We",
+     "biz"
+    ],
+    [
+     "rode",
+     "bindik"
+    ],
+    [
+     "our bikes",
+     "bisikletlerimize"
+    ],
+    [
+     "along the coast",
+     "sahil boyunca"
+    ],
+    [
+     "last year",
+     "geçen yıl"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "fly",
+   "haller": [
+    [
+     "fly",
+     "uçmak"
+    ],
+    [
+     "flew",
+     "uçtu"
+    ],
+    [
+     "will fly",
+     "uçacak"
+    ]
+   ],
+   "cumle": "They flew to Japan with their parents in June.",
+   "cumleTr": "Haziranda anne babalarıyla Japonya'ya uçtular.",
+   "obekler": [
+    [
+     "They",
+     "onlar"
+    ],
+    [
+     "flew",
+     "uçtular"
+    ],
+    [
+     "to Japan",
+     "Japonya'ya"
+    ],
+    [
+     "with their parents",
+     "anne babalarıyla"
+    ],
+    [
+     "in June",
+     "haziranda"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "speak",
+   "haller": [
+    [
+     "speak",
+     "konuşmak"
+    ],
+    [
+     "spoke",
+     "konuştu"
+    ],
+    [
+     "will speak",
+     "konuşacak"
+    ]
+   ],
+   "cumle": "The doctor spoke with a nurse in the hallway a minute ago.",
+   "cumleTr": "Doktor bir dakika önce koridorda bir hemşireyle konuştu.",
+   "obekler": [
+    [
+     "The doctor",
+     "doktor"
+    ],
+    [
+     "spoke",
+     "konuştu"
+    ],
+    [
+     "with a nurse",
+     "bir hemşireyle"
+    ],
+    [
+     "in the hallway",
+     "koridorda"
+    ],
+    [
+     "a minute ago",
+     "bir dakika önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "nasil",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "know",
+   "haller": [
+    [
+     "know",
+     "bilmek"
+    ],
+    [
+     "knew",
+     "biliyordu"
+    ],
+    [
+     "will know",
+     "bilecek"
+    ]
+   ],
+   "cumle": "Everyone knew the right answer in the classroom yesterday morning.",
+   "cumleTr": "Dün sabah sınıfta herkes doğru cevabı biliyordu.",
+   "obekler": [
+    [
+     "Everyone",
+     "herkes"
+    ],
+    [
+     "knew",
+     "biliyordu"
+    ],
+    [
+     "the right answer",
+     "doğru cevabı"
+    ],
+    [
+     "in the classroom",
+     "sınıfta"
+    ],
+    [
+     "yesterday morning",
+     "dün sabah"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "draw",
+   "haller": [
+    [
+     "draw",
+     "çizmek"
+    ],
+    [
+     "drew",
+     "çizdi"
+    ],
+    [
+     "will draw",
+     "çizecek"
+    ]
+   ],
+   "cumle": "The little girl drew a colourful rainbow on the wall on Sunday.",
+   "cumleTr": "Küçük kız pazar günü duvara renkli bir gökkuşağı çizdi.",
+   "obekler": [
+    [
+     "The little girl",
+     "küçük kız"
+    ],
+    [
+     "drew",
+     "çizdi"
+    ],
+    [
+     "a colourful rainbow",
+     "renkli bir gökkuşağı"
+    ],
+    [
+     "on the wall",
+     "duvara"
+    ],
+    [
+     "on Sunday",
+     "pazar günü"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "write",
+   "haller": [
+    [
+     "write",
+     "yazmak"
+    ],
+    [
+     "wrote",
+     "yazdı"
+    ],
+    [
+     "will write",
+     "yazacak"
+    ]
+   ],
+   "cumle": "I wrote a short story about the sea during the holiday.",
+   "cumleTr": "Tatil boyunca deniz hakkında kısa bir hikâye yazdım.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "wrote",
+     "yazdım"
+    ],
+    [
+     "a short story",
+     "kısa bir hikâye"
+    ],
+    [
+     "about the sea",
+     "deniz hakkında"
+    ],
+    [
+     "during the holiday",
+     "tatil boyunca"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "hak",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "sleep",
+   "haller": [
+    [
+     "sleep",
+     "uyumak"
+    ],
+    [
+     "slept",
+     "uyudu"
+    ],
+    [
+     "will sleep",
+     "uyuyacak"
+    ]
+   ],
+   "cumle": "The bear slept in a deep cave last winter.",
+   "cumleTr": "Ayı geçen kış derin bir mağarada uyudu.",
+   "obekler": [
+    [
+     "The bear",
+     "ayı"
+    ],
+    [
+     "slept",
+     "uyudu"
+    ],
+    [
+     "in a deep cave",
+     "derin bir mağarada"
+    ],
+    [
+     "last winter",
+     "geçen kış"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "leave",
+   "haller": [
+    [
+     "leave",
+     "ayrılmak"
+    ],
+    [
+     "left",
+     "ayrıldı"
+    ],
+    [
+     "will leave",
+     "ayrılacak"
+    ]
+   ],
+   "cumle": "The bus left the station at noon.",
+   "cumleTr": "Otobüs öğlen istasyondan ayrıldı.",
+   "obekler": [
+    [
+     "The bus",
+     "otobüs"
+    ],
+    [
+     "left",
+     "ayrıldı"
+    ],
+    [
+     "the station",
+     "istasyondan"
+    ],
+    [
+     "at noon",
+     "öğlen"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "lose",
+   "haller": [
+    [
+     "lose",
+     "kaybetmek"
+    ],
+    [
+     "lost",
+     "kaybetti"
+    ],
+    [
+     "will lose",
+     "kaybedecek"
+    ]
+   ],
+   "cumle": "Our team lost an important match on Wednesday.",
+   "cumleTr": "Takımımız çarşamba günü önemli bir maçı kaybetti.",
+   "obekler": [
+    [
+     "Our team",
+     "takımımız"
+    ],
+    [
+     "lost",
+     "kaybetti"
+    ],
+    [
+     "an important match",
+     "önemli bir maçı"
+    ],
+    [
+     "on Wednesday",
+     "çarşamba günü"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "hear",
+   "haller": [
+    [
+     "hear",
+     "duymak"
+    ],
+    [
+     "heard",
+     "duydu"
+    ],
+    [
+     "will hear",
+     "duyacak"
+    ]
+   ],
+   "cumle": "I heard loud music from the window an hour ago.",
+   "cumleTr": "Bir saat önce pencereden yüksek sesli müzik duydum.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "heard",
+     "duydum"
+    ],
+    [
+     "loud music",
+     "yüksek sesli müzik"
+    ],
+    [
+     "from the window",
+     "pencereden"
+    ],
+    [
+     "an hour ago",
+     "bir saat önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "meet",
+   "haller": [
+    [
+     "meet",
+     "tanışmak"
+    ],
+    [
+     "met",
+     "tanıştı"
+    ],
+    [
+     "will meet",
+     "tanışacak"
+    ]
+   ],
+   "cumle": "We met a famous writer at the library the other day.",
+   "cumleTr": "Geçen gün kütüphanede ünlü bir yazarla tanıştık.",
+   "obekler": [
+    [
+     "We",
+     "biz"
+    ],
+    [
+     "met",
+     "tanıştık"
+    ],
+    [
+     "a famous writer",
+     "ünlü bir yazarla"
+    ],
+    [
+     "at the library",
+     "kütüphanede"
+    ],
+    [
+     "the other day",
+     "geçen gün"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "nasil",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "say",
+   "haller": [
+    [
+     "say",
+     "demek"
+    ],
+    [
+     "said",
+     "dedi"
+    ],
+    [
+     "will say",
+     "diyecek"
+    ]
+   ],
+   "cumle": "The guide said welcome to the visitors at nine o'clock.",
+   "cumleTr": "Rehber saat dokuzda ziyaretçilere hoş geldiniz dedi.",
+   "obekler": [
+    [
+     "The guide",
+     "rehber"
+    ],
+    [
+     "said",
+     "dedi"
+    ],
+    [
+     "welcome",
+     "hoş geldiniz"
+    ],
+    [
+     "to the visitors",
+     "ziyaretçilere"
+    ],
+    [
+     "at nine o'clock",
+     "saat dokuzda"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "kime",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "tell",
+   "haller": [
+    [
+     "tell",
+     "anlatmak"
+    ],
+    [
+     "told",
+     "anlattı"
+    ],
+    [
+     "will tell",
+     "anlatacak"
+    ]
+   ],
+   "cumle": "My grandmother told us a true story last weekend.",
+   "cumleTr": "Büyükannem geçen hafta sonu bize gerçek bir hikâye anlattı.",
+   "obekler": [
+    [
+     "My grandmother",
+     "büyükannem"
+    ],
+    [
+     "told",
+     "anlattı"
+    ],
+    [
+     "us",
+     "bize"
+    ],
+    [
+     "a true story",
+     "gerçek bir hikâye"
+    ],
+    [
+     "last weekend",
+     "geçen hafta sonu"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "kime",
+    "ne",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "feel",
+   "haller": [
+    [
+     "feel",
+     "hissetmek"
+    ],
+    [
+     "felt",
+     "hissetti"
+    ],
+    [
+     "will feel",
+     "hissedecek"
+    ]
+   ],
+   "cumle": "You felt much better with this medicine the next day.",
+   "cumleTr": "Ertesi gün bu ilaçla çok daha iyi hissettin.",
+   "obekler": [
+    [
+     "You",
+     "sen"
+    ],
+    [
+     "felt",
+     "hissettin"
+    ],
+    [
+     "much better",
+     "çok daha iyi"
+    ],
+    [
+     "with this medicine",
+     "bu ilaçla"
+    ],
+    [
+     "the next day",
+     "ertesi gün"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "nasil",
+    "ne",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "keep",
+   "haller": [
+    [
+     "keep",
+     "saklamak"
+    ],
+    [
+     "kept",
+     "sakladı"
+    ],
+    [
+     "will keep",
+     "saklayacak"
+    ]
+   ],
+   "cumle": "I kept your secret in my heart for years.",
+   "cumleTr": "Sırrını yıllarca kalbimde sakladım.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "kept",
+     "sakladım"
+    ],
+    [
+     "your secret",
+     "sırrını"
+    ],
+    [
+     "in my heart",
+     "kalbimde"
+    ],
+    [
+     "for years",
+     "yıllarca"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    2,
+    4,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "find",
+   "haller": [
+    [
+     "find",
+     "bulmak"
+    ],
+    [
+     "found",
+     "buldu"
+    ],
+    [
+     "will find",
+     "bulacak"
+    ]
+   ],
+   "cumle": "A farmer found gold coins under the ground a long time ago.",
+   "cumleTr": "Uzun zaman önce bir çiftçi toprağın altında altın paralar buldu.",
+   "obekler": [
+    [
+     "A farmer",
+     "bir çiftçi"
+    ],
+    [
+     "found",
+     "buldu"
+    ],
+    [
+     "gold coins",
+     "altın paralar"
+    ],
+    [
+     "under the ground",
+     "toprağın altında"
+    ],
+    [
+     "a long time ago",
+     "uzun zaman önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "make",
+   "haller": [
+    [
+     "make",
+     "yapmak"
+    ],
+    [
+     "made",
+     "yaptı"
+    ],
+    [
+     "will make",
+     "yapacak"
+    ]
+   ],
+   "cumle": "She made strawberry jam at home last autumn.",
+   "cumleTr": "O, geçen sonbahar evde çilek reçeli yaptı.",
+   "obekler": [
+    [
+     "She",
+     "o"
+    ],
+    [
+     "made",
+     "yaptı"
+    ],
+    [
+     "strawberry jam",
+     "çilek reçeli"
+    ],
+    [
+     "at home",
+     "evde"
+    ],
+    [
+     "last autumn",
+     "geçen sonbahar"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "hit",
+   "haller": [
+    [
+     "hit",
+     "vurmak"
+    ],
+    [
+     "hit",
+     "vurdu"
+    ],
+    [
+     "will hit",
+     "vuracak"
+    ]
+   ],
+   "cumle": "The rain hit the glass very hard during the storm.",
+   "cumleTr": "Yağmur fırtına sırasında cama çok sert vurdu.",
+   "obekler": [
+    [
+     "The rain",
+     "yağmur"
+    ],
+    [
+     "hit",
+     "vurdu"
+    ],
+    [
+     "the glass",
+     "cama"
+    ],
+    [
+     "very hard",
+     "çok sert"
+    ],
+    [
+     "during the storm",
+     "fırtına sırasında"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "do",
+   "haller": [
+    [
+     "do",
+     "yapmak"
+    ],
+    [
+     "did",
+     "yaptı"
+    ],
+    [
+     "will do",
+     "yapacak"
+    ]
+   ],
+   "cumle": "He did his homework on the train ten minutes ago.",
+   "cumleTr": "O, on dakika önce trende ödevini yaptı.",
+   "obekler": [
+    [
+     "He",
+     "o"
+    ],
+    [
+     "did",
+     "yaptı"
+    ],
+    [
+     "his homework",
+     "ödevini"
+    ],
+    [
+     "on the train",
+     "trende"
+    ],
+    [
+     "ten minutes ago",
+     "on dakika önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "wear",
+   "haller": [
+    [
+     "wear",
+     "giymek"
+    ],
+    [
+     "wore",
+     "giydi"
+    ],
+    [
+     "will wear",
+     "giyecek"
+    ]
+   ],
+   "cumle": "I wore a blue dress at the wedding that night.",
+   "cumleTr": "O gece düğünde mavi bir elbise giydim.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "wore",
+     "giydim"
+    ],
+    [
+     "a blue dress",
+     "mavi bir elbise"
+    ],
+    [
+     "at the wedding",
+     "düğünde"
+    ],
+    [
+     "that night",
+     "o gece"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "forget",
+   "haller": [
+    [
+     "forget",
+     "unutmak"
+    ],
+    [
+     "forgot",
+     "unuttu"
+    ],
+    [
+     "will forget",
+     "unutacak"
+    ]
+   ],
+   "cumle": "I forgot all my passwords at work on the first day.",
+   "cumleTr": "İlk gün iş yerinde bütün şifrelerimi unuttum.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "forgot",
+     "unuttum"
+    ],
+    [
+     "all my passwords",
+     "bütün şifrelerimi"
+    ],
+    [
+     "at work",
+     "iş yerinde"
+    ],
+    [
+     "on the first day",
+     "ilk gün"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "read",
+   "haller": [
+    [
+     "read",
+     "okumak"
+    ],
+    [
+     "read",
+     "okudu"
+    ],
+    [
+     "will read",
+     "okuyacak"
+    ]
+   ],
+   "cumle": "The old man read the newspaper on a bench last Tuesday.",
+   "cumleTr": "Yaşlı adam geçen salı bir bankta gazeteyi okudu.",
+   "obekler": [
+    [
+     "The old man",
+     "yaşlı adam"
+    ],
+    [
+     "read",
+     "okudu"
+    ],
+    [
+     "the newspaper",
+     "gazeteyi"
+    ],
+    [
+     "on a bench",
+     "bir bankta"
+    ],
+    [
+     "last Tuesday",
+     "geçen salı"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "win",
+   "haller": [
+    [
+     "win",
+     "kazanmak"
+    ],
+    [
+     "won",
+     "kazandı"
+    ],
+    [
+     "will win",
+     "kazanacak"
+    ]
+   ],
+   "cumle": "We won the gold medal together four years ago.",
+   "cumleTr": "Dört yıl önce birlikte altın madalyayı kazandık.",
+   "obekler": [
+    [
+     "We",
+     "biz"
+    ],
+    [
+     "won",
+     "kazandık"
+    ],
+    [
+     "the gold medal",
+     "altın madalyayı"
+    ],
+    [
+     "together",
+     "birlikte"
+    ],
+    [
+     "four years ago",
+     "dört yıl önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "take",
+   "haller": [
+    [
+     "take",
+     "almak"
+    ],
+    [
+     "took",
+     "aldı"
+    ],
+    [
+     "will take",
+     "alacak"
+    ]
+   ],
+   "cumle": "The students took piano lessons at school every week.",
+   "cumleTr": "Öğrenciler her hafta okulda piyano dersi aldı.",
+   "obekler": [
+    [
+     "The students",
+     "öğrenciler"
+    ],
+    [
+     "took",
+     "aldı"
+    ],
+    [
+     "piano lessons",
+     "piyano dersi"
+    ],
+    [
+     "at school",
+     "okulda"
+    ],
+    [
+     "every week",
+     "her hafta"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "cut",
+   "haller": [
+    [
+     "cut",
+     "kesmek"
+    ],
+    [
+     "cut",
+     "kesti"
+    ],
+    [
+     "will cut",
+     "kesecek"
+    ]
+   ],
+   "cumle": "The barber cut my long hair too short last spring.",
+   "cumleTr": "Berber geçen ilkbahar uzun saçımı çok kısa kesti.",
+   "obekler": [
+    [
+     "The barber",
+     "berber"
+    ],
+    [
+     "cut",
+     "kesti"
+    ],
+    [
+     "my long hair",
+     "uzun saçımı"
+    ],
+    [
+     "too short",
+     "çok kısa"
+    ],
+    [
+     "last spring",
+     "geçen ilkbahar"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    2,
+    3,
+    1
+   ]
+  },
+  {
+   "kelime": "put",
+   "haller": [
+    [
+     "put",
+     "koymak"
+    ],
+    [
+     "put",
+     "koydu"
+    ],
+    [
+     "will put",
+     "koyacak"
+    ]
+   ],
+   "cumle": "I put fresh flowers on the table before dinner.",
+   "cumleTr": "Akşam yemeğinden önce masaya taze çiçekler koydum.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "put",
+     "koydum"
+    ],
+    [
+     "fresh flowers",
+     "taze çiçekler"
+    ],
+    [
+     "on the table",
+     "masaya"
+    ],
+    [
+     "before dinner",
+     "akşam yemeğinden önce"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
   }
  ]
 }

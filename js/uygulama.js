@@ -1,9 +1,9 @@
 "use strict";{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
-const ROL={kim:["#ffd45e","kim?"],yap:["#ff9a86","ne yaptı?"],ne:["#ffb75a","neyi?"],yer:["#a5df79","nereye, nerede?"],nasil:["#86dcf2","neyle, kiminle?"],zaman:["#c3bcff","ne zaman?"]};
+const ROL={kim:["#ffd45e","kim?"],yap:["#ff9a86","ne yaptı?"],ne:["#ffb75a","neyi, neye?"],yer:["#a5df79","nerede, nereye, nereden?"],nasil:["#86dcf2","nasıl, neyle, kiminle?"],zaman:["#c3bcff","ne zaman?"],kime:["#ff9fd0","kime?"],icin:["#86dcf2","ne için?"],hak:["#86dcf2","ne hakkında?"]};
 const pop=x=>{x=c01(x);return 1+2.2*(x-1)**3+1.2*(x-1)**2},KIL=C(0xd9d2c8);
 // gökyüzü, gök ışığı, güneş rengi, güneş gücü, gece, güneş yüksekliği
-const H={gun:["#8fd6e8",.72,"#fff1d0",.62,0,5.2],gece:["#25285f",.36,"#9fb0ff",.34,1,-9],safak:["#ffb9a3",.6,"#ffd0a0",.6,0,1.2],kil:["#e8e2d9",.66,"#ffffff",.5,0,-9],sabah:["#ffe7a8",.64,"#ffe0a0",.62,0,2.6],ikindi:["#ffc98b",.6,"#ffc27a",.68,0,3.8],dun:["#cdc6f2",.68,"#fff1e0",.56,0,4.4],ogle:["#bfe8d4",.72,"#fff4d8",.64,0,6]};
+const H={gun:["#8fd6e8",.72,"#fff1d0",.62,0,5.2],gece:["#25285f",.36,"#9fb0ff",.34,1,-9],safak:["#ffb9a3",.6,"#ffd0a0",.6,0,1.2],kil:["#e8e2d9",.66,"#ffffff",.5,0,-9],sabah:["#ffe7a8",.64,"#ffe0a0",.62,0,2.6],ikindi:["#ffc98b",.6,"#ffc27a",.68,0,3.8],dun:["#cdc6f2",.68,"#fff1e0",.56,0,4.4],ogle:["#bfe8d4",.72,"#fff4d8",.64,0,6],safak2:["#ffc9a8",.64,"#ffd8a8",.62,0,1.6],yagmur:["#9fb4cc",.62,"#e8f0ff",.42,0,-9],firtina:["#6f83a8",.6,"#dfe8ff",.44,0,-9],kis:["#dcecf8",.72,"#ffffff",.5,0,3.4],sonbahar:["#ffd9a0",.64,"#ffd9a0",.62,0,3.4],bahar:["#cfeed8",.72,"#fff4e0",.6,0,4.8]};
 const GEN=[[[1,2.3,13.5],[0,1.1,0],[.3,2.1,12.4]],[[-2.5,2.8,13],[0,1.1,0],[-1.4,2.4,12.3]],[[2.6,1.7,12.6],[0,1.1,0],[1.6,2,13]],[[-5.5,3.4,12.5],[0,.9,0],[4.6,3.8,12.6]]];
 let video,W,bar,plan,t=0,dik=false,run=false,ok=true,ses=true,ac=null,c0=0,t0=0,p0=0,rn,sc,cam,G={},dun={},D;
 function planla(){bar=240/video.bpm;plan=[];let s=0;const ek=(ha,k,b)=>{plan.push({s,d:b*bar,ha,k});s+=b*bar};
