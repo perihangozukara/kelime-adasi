@@ -1,0 +1,39 @@
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:#2b2a63;color:#fff;font:500 16px/1.55 Fredoka,system-ui,sans-serif;overflow-x:clip}
+header,main,section{padding-inline:max(5vw,16px)}header{padding-top:clamp(22px,3vw,44px)}section{padding-block:clamp(26px,3.5vw,52px)}
+header>*,main>*,section>*{max-width:1240px;margin-inline:auto}
+h1,h2{line-height:1.1;margin-block:0;font-weight:700}h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(24px,3.6vw,38px)}p{margin-block:8px 0}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}#videolar:empty{display:none}
+button{font:700 16px Fredoka,system-ui,sans-serif;min-height:44px;padding:8px 18px;border:2px solid #fff;border-radius:22px;background:none;color:#fff;cursor:pointer}
+button[aria-pressed=true],#oynat{background:#ff8f7a;border-color:#ff8f7a;color:#1d1230}
+#kelimeler button[aria-pressed=true]{background:#ffd972;border-color:#ffd972}
+:focus-visible{outline:3px solid #ffe08a;outline-offset:3px}.gun :focus-visible{outline-color:#17183f}
+.ek{position:relative;aspect-ratio:16/9;container-type:inline-size;border-radius:16px;overflow:hidden;background:#8fd6e8;line-height:1.05;margin-top:16px}
+#ekran.dik{aspect-ratio:9/16;width:min(100%,calc(78vh*9/16))}
+.ek canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block}
+.ov,.per{position:absolute;inset:0;font-weight:700}
+.per{background:linear-gradient(90deg,var(--g) 28%,transparent 52%)}.dik .per{background:linear-gradient(var(--g) 24%,transparent 46%)}
+.no{position:absolute;left:3cqw;top:3cqw;font-size:2.3cqw;padding:.7cqw 1.5cqw;border-radius:3cqw;background:#17183f;color:#fff}
+.yaz{position:absolute;left:5cqw;top:0;height:48cqw;width:41cqw;display:flex;flex-direction:column;justify-content:center;transform-origin:0 50%}
+.en{font-size:9.6cqw;letter-spacing:-.02em;transform-origin:0 60%;text-wrap:balance}.uz{font-size:6.2cqw}.tr{font-size:4.6cqw;margin-top:1.4cqw;text-wrap:balance}
+.zam{position:relative;margin-top:4.5cqw;width:32cqw;display:flex;justify-content:space-between;font-size:2.1cqw;padding-top:2.8cqw}
+.zam:before{content:"";position:absolute;left:1cqw;right:1cqw;top:.9cqw;height:.45cqw;background:currentColor;opacity:.35}
+.zam i{position:absolute;top:0;width:2.2cqw;height:2.2cqw;border-radius:50%;background:#ff7f6b;border:.4cqw solid currentColor}
+.cum{font-size:4.4cqw;line-height:1.16}.cum+.cum{font-size:2.8cqw;margin-top:2cqw;line-height:1.25}.cum span,.bar span{display:inline-block;white-space:nowrap}
+.bar{position:absolute;left:50%;bottom:2.6cqw;transform:translateX(-50%);background:#17183f;color:#fff;border-radius:2.4cqw;padding:1.1cqw 2cqw 1.3cqw;text-align:center;width:max-content;max-width:94cqw;font-size:2.9cqw}
+.bar div+div{font-size:2.2cqw;margin-top:.7cqw}.bar span{padding:.35cqw .8cqw;border-radius:1.2cqw}
+.dik .no{font-size:4.4cqw;padding:1.3cqw 3cqw;left:5cqw;top:5cqw}
+.dik .yaz{left:4cqw;width:92cqw;height:auto;top:18cqw;align-items:center;text-align:center;transform-origin:50% 0}
+.dik .en{font-size:19cqw;transform-origin:50% 60%}.dik .uz{font-size:12cqw}.dik .tr{font-size:8.6cqw}.dik .zam{width:70cqw;font-size:4.6cqw;padding-top:5.6cqw;margin-top:6cqw}.dik .zam:before{top:1.9cqw;height:.9cqw}.dik .zam i{width:4.6cqw;height:4.6cqw}
+.dik .cum{font-size:9.4cqw}.dik .cum+.cum{font-size:5.8cqw;margin-top:3.5cqw}
+.dik .bar{bottom:6cqw;font-size:5.1cqw;padding:2.5cqw 2cqw;border-radius:4cqw;width:92cqw}.dik .bar div+div{font-size:4.3cqw;margin-top:1.6cqw}
+.kol{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}input{flex:1 1 180px;height:44px;accent-color:#ff8f7a}
+#sure{font-variant-numeric:tabular-nums;width:7.5em}.not{font-size:14px;color:#cfcdf2;padding-bottom:26px}
+.gun{background:#fff;color:#17183f}.gun>p{font-size:clamp(18px,2.4vw,24px)}
+#obek{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+#obek button{flex:1 1 170px;border:0;border-radius:16px;color:#17183f;text-align:left;padding:14px 16px;line-height:1.25;font-size:16px}
+#obek b{display:block;font-size:22px}#obek small{display:block;font-size:14px;margin-top:8px}
+#tum{list-style:none;padding:0;margin-block:18px 0}#tum li{border-top:1px solid #ffffff3d}
+#tum button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:4px 24px;padding:16px 0}
+#tum button:focus-visible{outline:3px solid #ffe08a}#tum b{font-size:22px;line-height:1.2}#tum span{display:block;color:#cfcdf2}#tum strong{font-size:18px}
+@media(max-width:620px){#tum button{grid-template-columns:minmax(0,1fr)}}

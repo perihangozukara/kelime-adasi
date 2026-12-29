@@ -1,0 +1,273 @@
+{
+ "ad": "Video 1",
+ "toplam": 50,
+ "bpm": 130,
+ "kelimeler": [
+  {
+   "kelime": "see",
+   "haller": [
+    [
+     "see",
+     "görmek"
+    ],
+    [
+     "saw",
+     "gördü"
+    ],
+    [
+     "will see",
+     "görecek"
+    ]
+   ],
+   "cumle": "I saw a cat in the park last night.",
+   "cumleTr": "Dün gece parkta bir kedi gördüm.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "saw",
+     "gördüm"
+    ],
+    [
+     "a cat",
+     "bir kedi"
+    ],
+    [
+     "in the park",
+     "parkta"
+    ],
+    [
+     "last night",
+     "dün gece"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "come",
+   "haller": [
+    [
+     "come",
+     "gelmek"
+    ],
+    [
+     "came",
+     "geldi"
+    ],
+    [
+     "will come",
+     "gelecek"
+    ]
+   ],
+   "cumle": "My aunt came to our house by train this morning.",
+   "cumleTr": "Teyzem bu sabah trenle evimize geldi.",
+   "obekler": [
+    [
+     "My aunt",
+     "teyzem"
+    ],
+    [
+     "came",
+     "geldi"
+    ],
+    [
+     "to our house",
+     "evimize"
+    ],
+    [
+     "by train",
+     "trenle"
+    ],
+    [
+     "this morning",
+     "bu sabah"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "sit",
+   "haller": [
+    [
+     "sit",
+     "oturmak"
+    ],
+    [
+     "sat",
+     "oturdu"
+    ],
+    [
+     "will sit",
+     "oturacak"
+    ]
+   ],
+   "cumle": "My grandfather sat under the old tree all afternoon.",
+   "cumleTr": "Dedem bütün öğleden sonra yaşlı ağacın altında oturdu.",
+   "obekler": [
+    [
+     "My grandfather",
+     "dedem"
+    ],
+    [
+     "sat",
+     "oturdu"
+    ],
+    [
+     "under the old tree",
+     "yaşlı ağacın altında"
+    ],
+    [
+     "all afternoon",
+     "bütün öğleden sonra"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    0,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "eat",
+   "haller": [
+    [
+     "eat",
+     "yemek"
+    ],
+    [
+     "ate",
+     "yedi"
+    ],
+    [
+     "will eat",
+     "yiyecek"
+    ]
+   ],
+   "cumle": "We ate a hot pizza in a small restaurant yesterday.",
+   "cumleTr": "Dün küçük bir restoranda sıcak bir pizza yedik.",
+   "obekler": [
+    [
+     "We",
+     "biz"
+    ],
+    [
+     "ate",
+     "yedik"
+    ],
+    [
+     "a hot pizza",
+     "sıcak bir pizza"
+    ],
+    [
+     "in a small restaurant",
+     "küçük bir restoranda"
+    ],
+    [
+     "yesterday",
+     "dün"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "yer",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  },
+  {
+   "kelime": "drink",
+   "haller": [
+    [
+     "drink",
+     "içmek"
+    ],
+    [
+     "drank",
+     "içti"
+    ],
+    [
+     "will drink",
+     "içecek"
+    ]
+   ],
+   "cumle": "I drank a cup of tea with my neighbour after lunch.",
+   "cumleTr": "Öğle yemeğinden sonra komşumla bir fincan çay içtim.",
+   "obekler": [
+    [
+     "I",
+     "ben"
+    ],
+    [
+     "drank",
+     "içtim"
+    ],
+    [
+     "a cup of tea",
+     "bir fincan çay"
+    ],
+    [
+     "with my neighbour",
+     "komşumla"
+    ],
+    [
+     "after lunch",
+     "öğle yemeğinden sonra"
+    ]
+   ],
+   "rol": [
+    "kim",
+    "yap",
+    "ne",
+    "nasil",
+    "zaman"
+   ],
+   "trSira": [
+    4,
+    3,
+    2,
+    1
+   ]
+  }
+ ]
+}
